@@ -1,4 +1,4 @@
-const API_KEY = 'AIzaSyD8Tp1bLoFOSN3ZH-rf0JhX7iuGxHKuKIk';
+const API_KEY = '';
 const API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
 
 const chatMessages = document.getElementById('chat-message');
